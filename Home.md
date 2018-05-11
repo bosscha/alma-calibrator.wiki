@@ -6,7 +6,7 @@ I usually do all the work inside a WORKINGDIR and run all the script from there.
 
 ## Preparation
 
-* Add [https://casaguides.nrao.edu/index.php/Analysis_Utilities analysis_script] inside the machine
+* Add [https://casaguides.nrao.edu/index.php/Analysis_Utilities](analysis_script) inside the machine
 * Put all the script inside the WORKINGDIR
 * Change one line in calibratoTools.py and calscript.py to add the PATH of /analysis_script
 
