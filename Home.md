@@ -17,6 +17,7 @@ A helper script to make a directory and then download the data using `downloadsc
 * rename the downloadscript by adding `_PROJECTNAME` before `.sh` -> e.g. `downloadRequest58718394_2012.1.00962.S.sh`
 * put it in `WORKINGDIR`
 * run 
+
 `python rundownload.py`
 
 it will create new directory (`PROJECTNAME`) and then it will download the data and put it on that directory.
